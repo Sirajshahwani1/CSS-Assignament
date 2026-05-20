@@ -1,0 +1,18 @@
+p {
+  color: rgb(207, 60, 139);
+}
+#main-heading {
+  color: #0000ff;
+}
+.intro {
+  color: green;
+}
+.box {
+  color: brown;
+}
+h1, h2 {
+  color: rgb(20, 254, 31);
+}
+.box a {
+  color: red;
+}
